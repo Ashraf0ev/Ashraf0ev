@@ -1,79 +1,24 @@
-<br clear="both">
+# Ashraf Muxtorjonov
 
-<div align="center">
-  <img height="300" width="600" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"  />
-</div>
+I'm a **full-stack developer** based in Tashkent, Uzbekistan. I focus on backend development with Python and Django, build interfaces with React and TypeScript, and deploy web applications on Linux.
 
-###
+[LinkedIn](https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b) · [Telegram](https://t.me/Ashraf_571) · [GitLab](https://gitlab.com/Ashraf0ev)
 
-# <h1 align="center">Hi👋I'm Ashraf Muxtorjonov!</h1>
+## Selected projects
 
-## 💻 About Me
-- 🌍 Full Stack Developer with a strong focus on backend development.
-- 🌱 Currently honing my skills in modern web technologies, including React and Node.js.
-- 🎨 Passionate about UI/UX design and proficient in tools like Figma, Canva, and Photoshop.
-- 🛠 Love automating processes, working with databases, and managing server environments.
+### [Weather Dashboard](https://github.com/Ashraf0ev/typescript-weather-dashboard) · TypeScript
 
----
+Search for a city, check the forecast, and set a temperature threshold for a favorite location. I built the interface with native browser APIs and TypeScript modules. Open-Meteo provides location and forecast data, while the browser stores favorites and alert rules locally.
 
-## 🛠 Skills
-### Backend:
-- Python (Django, ORM Peewee)
-- MySQL, MariaDB
-- Server configuration: **Nginx**, **Apache2**
-- Experience with **Webmin**
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,django,flask,python,fastapi,express,postgres,java" />
-  </a>
-</p>
+### [Brick Breaker](https://github.com/Ashraf0ev/arkanoid-py) · Python
 
-### Frontend:
-- JavaScript, React
-- HTML5, CSS3
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,react,html,css,sass,bootstrap,figma,ae,electron" />
-  </a>
-</p>
+I built this arcade game during my EPAM internship. The main challenge was making the ball respond consistently to collisions with the paddle and bricks as the levels got harder.
 
-### DevOps:
-- Knowledge of **Bash**, using **Zsh**
-- Server setup and app deployment
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,npm,gitlab,github,git,mysql,nginx,apache,bash,selenium,grafana,postgres,linux,postman,vim," /> 
-  </a>
-</p>
+## How I work
 
----
-
-## 📈 What I Do
-- 🏗 Develop full-stack web applications with Django and React.
-- 🎨 Design user-friendly interfaces and prototypes in Figma.
-- 🌐 Manage and configure server environments with Nginx, Apache2, and Webmin.
-- 📊 Work with relational databases like MySQL, MariaDB, and PostgreSQL.
-
----
-
-## 📩 Contact
-[![gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Ashrafjon_Mukhtorjonov@student.itpu.uz)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ashraf_571)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/ashik_4551/)
-[![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/Ashraf0ev)
-[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashraf0ev)
-
----
-
-## 🚀 Goals for 2025
-- Master advanced React concepts and improve frontend development skills.
-- Contribute to open-source projects and strengthen my community presence.
-- Master Docker and containerization to streamline application deployment.
-- Deepen my knowledge of server environment management and DevOps practices.
-
----
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=filimonovalexey.filimonovalexey&"  />
-</div>
+| Area | Tools |
+| --- | --- |
+| APIs and automation | Python, Django, Node.js, Express, REST |
+| Interfaces | TypeScript, React, HTML, CSS, Figma |
+| Databases | PostgreSQL, MySQL, MariaDB |
+| Deployment | Linux, Nginx, Bash, Git |
