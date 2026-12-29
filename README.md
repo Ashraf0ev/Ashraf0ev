@@ -17,7 +17,7 @@ I also work on **marketing analytics and business automation**, combining data p
 <p align="center">
 <a href="https://echelon-ai.space/"><img src="Echelon.svg" width="32%" alt="Echelon"></a>
 <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
-<a href="https://belf.uz/ru/"><img src="BELF.svg" width="32%" alt="BELF"></a><br>
+<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="32%" alt="BELF"></a><br>
 <a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
 <img src="Agentlik.svg?v=3" width="32%" alt="Agentlik">
 <img src="SteakHouse.svg?v=3" width="32%" alt="Steak House">
@@ -25,33 +25,41 @@ I also work on **marketing analytics and business automation**, combining data p
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack development
 
-I’m a full-stack developer on an AI agent platform. On the public website, I contributed to interactive demos, localized pages and faster 3D rendering on mobile.
+I optimized the interactive 3D server rack for phones and updated the mobile app’s navigation and collapsible chat history.
+
+`TypeScript` `Astro` `Three.js` `React` `Capacitor`
 
 ### NUMA · [Nutrition](https://numa.uz/ru) and [Kids](https://kids.numa.uz/)
 
-I build marketing analytics tools and reporting interfaces for both NUMA brands.
+I built daily reporting views for Nutrition and Kids, added department breakdowns and adapted wide tables for smaller screens.
 
-### [BELF](https://belf.uz/ru/) · Time tracking
+`Python` `React` `TypeScript` `Vite` `Recharts`
 
-I’m a software developer on the team building BELF’s time and attendance application.
+### [BELF](https://belf.uz/ru/) · Exam proctoring
 
-### [ITXABAR](https://itxabar.uz/) · Media
+I contribute to BELF’s online exam proctoring system, focusing on integrations and exam session analytics.
 
-I develop software for a newsroom covering startups and technology in Uzbekistan.
+**Product stack** · `C#` `.NET` `Node.js` `Express` `Prisma` `PostgreSQL` `React`
 
-### Agentlik · Web application
+### [ITXABAR](https://itxabar.uz/) · Editorial automation
 
-I work on a social media product for small businesses.
+I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it with GitHub Actions.
+
+`JavaScript` `Node.js` `Sanity` `GitHub Actions` `Vitest`
+
+### Agentlik · AI content planning
+
+I integrated a local model through Ollama for content planning and added duplicate posting protection to the Telegram bot.
+
+`TypeScript` `Next.js` `React` `Ollama` `Telegram Bot API`
 
 ### Steak House · Local project
 
-A restaurant web application.
+I connected the storefront to the team’s API and added lazy loading for customer accounts, the admin panel and fulfillment options.
 
-### Code highlights
+**Product stack** · `React` `JavaScript` `Vite` `ASP.NET Core` `EF Core` `SQLite`
 
-I built **Weather Dashboard** with TypeScript and native browser APIs. In **Brick Breaker**, I used Python to model ball movement and collisions.
-
-[Engineering notes and other builds →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
+[**Engineering notes on 10 projects →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
 
 ## Tools I use
 
