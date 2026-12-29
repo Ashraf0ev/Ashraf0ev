@@ -18,7 +18,7 @@ I implemented paddle controls, ball movement and brick collisions. The player ha
 
 ## Steak House
 
-A team project building a restaurant web application.
+A restaurant web app that runs locally.
 
 ## Digital Cinema
 

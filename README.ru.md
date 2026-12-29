@@ -1,10 +1,16 @@
-<img src="engine.svg" width="100%" alt="Ashraf Muxtorjonov · Software &amp; AI Engineer · Full-Stack Development | Python &amp; Node.js · Marketing Analytics &amp; Business Automation">
+<img src="engine.svg?v=3" width="100%" alt="Ashraf Muxtorjonov · Software &amp; AI Engineer · Full-Stack Development · AI Agents &amp; APIs · Marketing Analytics &amp; Business Automation">
 
 <p align="center">
 <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/README.md">English</a> · <b>Русский</b> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b">LinkedIn</a> · <a href="https://t.me/Ashraf_571">Telegram</a> · <a href="https://www.instagram.com/ashik_pm04/">Instagram</a> · <a href="https://gitlab.com/Ashraf0ev">GitLab</a>
 </p>
 
-Я **Ашраф**, разработчик из Ташкента. Пишу на Python и TypeScript. Мои основные направления — веб-приложения, ИИ-агенты, интеграции и аналитика.
+## Обо мне
+
+Я **Ашраф**, Software & AI Engineer из Ташкента. Пишу серверные приложения на **Python и Node.js**, а для интерфейсов использую **TypeScript, React и Next.js**.
+
+Мне интересно, что происходит вокруг языковой модели. Какие инструменты доступны агенту? Что он должен помнить между сообщениями? Когда стоит запросить подтверждение у человека? Эти вопросы определяют, как я проектирую API и интерфейсы для ИИ.
+
+Ещё одно направление моей работы — **маркетинговая аналитика и автоматизация**. Здесь я соединяю работу с данными, разработку веб-приложений и дизайн отчётов.
 
 ## Проекты
 
@@ -13,8 +19,8 @@
 <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
 <a href="https://belf.uz/ru/"><img src="BELF.svg" width="32%" alt="BELF"></a><br>
 <a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#agentlik"><img src="Agentlik.svg" width="32%" alt="Agentlik"></a>
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#steak-house"><img src="SteakHouse.svg" width="32%" alt="Steak House"></a>
+<img src="Agentlik.svg?v=3" width="32%" alt="Agentlik">
+<img src="SteakHouse.svg?v=3" width="32%" alt="Steak House">
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack разработка
@@ -37,11 +43,15 @@
 
 Работаю над продуктом для малого бизнеса в сфере социальных сетей.
 
+### Steak House · Локальный проект
+
+Веб-приложение для ресторана.
+
 ### Другие разработки
 
 В **Weather Dashboard** я использовал TypeScript и браузерные API без UI-фреймворка. В **Brick Breaker** на Python работал над движением мяча и обработкой столкновений.
 
-[Steak House, Digital Cinema и другие проекты →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
+[Технические заметки и другие проекты →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
 
 ## Технологии
 
