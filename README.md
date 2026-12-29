@@ -1,26 +1,57 @@
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md"><img src="tashkent.webp" width="100%" alt="Ashraf Muxtorjonov — Software &amp; AI Engineer, Tashkent"></a>
+<img src="engine.svg" width="100%" alt="Ashraf Muxtorjonov · Software &amp; AI Engineer · Full-Stack Development | Python &amp; Node.js · Marketing Analytics &amp; Business Automation">
 
-I’m **Ashraf Muxtorjonov**, a software engineer in Tashkent. I work across the stack in Python and TypeScript, building web apps, connecting AI agents to CRMs and developing sales analytics.
+<p align="center">
+<b>English</b> · <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/README.ru.md">Русский</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b">LinkedIn</a> · <a href="https://t.me/Ashraf_571">Telegram</a> · <a href="https://www.instagram.com/ashik_pm04/">Instagram</a> · <a href="https://gitlab.com/Ashraf0ev">GitLab</a>
+</p>
 
-As a dispatcher, I learned the difference between an order placed and an order delivered. Today I help marketing teams see that gap and trace completed sales back to the campaigns that brought customers in.
+I’m **Ashraf**, a software engineer based in Tashkent. I build web apps with Python and TypeScript. My work spans AI agents, integrations and analytics.
 
-[**Portfolio**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md) · [LinkedIn](https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b) · [Telegram](https://t.me/Ashraf_571) · [Instagram](https://www.instagram.com/ashik_pm04/) · [Русский](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/README.ru.md)
+## Selected projects
 
-### Selected work
+<p align="center">
+<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="32%" alt="Echelon"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
+<a href="https://belf.uz/ru/"><img src="BELF.svg" width="32%" alt="BELF"></a><br>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#agentlik"><img src="Agentlik.svg" width="32%" alt="Agentlik"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#steak-house"><img src="SteakHouse.svg" width="32%" alt="Steak House"></a>
+</p>
 
-| Project | My contribution |
-| :--- | :--- |
-| [**Echelon**](https://echelon-ai.space/) | Full-stack developer working on AI agents, integrations and the public product website. |
-| [**NUMA**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa) | I build reports connecting ad spend, leads and deliveries across [Nutrition](https://numa.uz/ru) and [Kids](https://kids.numa.uz/). |
-| [**BELF**](https://belf.uz/ru/) | Software developer on the team building a time tracking application. |
-| [**ITXABAR**](https://itxabar.uz/) | I work on publishing tools for a newsroom covering technology in Uzbekistan. |
-| [**Agentlik**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#agentlik) | I develop tools for small businesses to plan and publish social content. |
+### [Echelon](https://echelon-ai.space/) · Full-stack development
 
-### Experience and education
+I’m a full-stack developer on an AI agent platform. On the public website, I contributed to interactive demos, localized pages and faster 3D rendering on mobile.
 
-I’ve studied **Software Engineering** at [IT Park University](https://itpu.uz/) since 2024. I was deputy lead of the JavaScript team on Steak House and helped coordinate university events, including the PAYNET × ITPU Hackathon.
+### NUMA · [Nutrition](https://numa.uz/ru) and [Kids](https://kids.numa.uz/)
 
-[Projects, internship and career history →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#career)
+I build marketing analytics tools and reporting interfaces for both NUMA brands.
 
-**Core stack** · Python, Node.js, TypeScript, React, Next.js, PostgreSQL  
+### [BELF](https://belf.uz/ru/) · Time tracking
+
+I’m a software developer on the team building BELF’s time and attendance application.
+
+### [ITXABAR](https://itxabar.uz/) · Media
+
+I develop software for a newsroom covering startups and technology in Uzbekistan.
+
+### Agentlik · Web application
+
+I work on a social media product for small businesses.
+
+### Code highlights
+
+I built **Weather Dashboard** with TypeScript and native browser APIs. In **Brick Breaker**, I used Python to model ball movement and collisions.
+
+[Steak House, Digital Cinema and more projects →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
+
+## Tools I use
+
+| Area | Languages and tools |
+| --- | --- |
+| Programming and queries | Python, TypeScript, JavaScript, SQL, Java |
+| Backend | Django, Node.js, Express, REST APIs, webhooks |
+| Frontend | React, Next.js, HTML, CSS |
+| Data and analytics | PostgreSQL, MySQL, Excel, Meta Marketing API |
+| AI and messaging | OpenAI API, Telegram Bot API, Instagram Messaging |
+| Deployment | Linux, Nginx, Bash, Git |
+
 **Spoken languages** · Russian and English

@@ -1,26 +1,57 @@
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md"><img src="tashkent.webp" width="100%" alt="Ashraf Muxtorjonov — Software &amp; AI Engineer, Tashkent"></a>
+<img src="engine.svg" width="100%" alt="Ashraf Muxtorjonov · Software &amp; AI Engineer · Full-Stack Development | Python &amp; Node.js · Marketing Analytics &amp; Business Automation">
 
-Я **Ашраф** из Ташкента. Разрабатываю веб-приложения на Python и TypeScript, подключаю ИИ-агентов к CRM и создаю инструменты для анализа продаж.
+<p align="center">
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/README.md">English</a> · <b>Русский</b> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b">LinkedIn</a> · <a href="https://t.me/Ashraf_571">Telegram</a> · <a href="https://www.instagram.com/ashik_pm04/">Instagram</a> · <a href="https://gitlab.com/Ashraf0ev">GitLab</a>
+</p>
 
-Я начинал диспетчером и хорошо помню разницу между «заказ оформлен» и «заказ доставлен». Теперь помогаю командам увидеть эту разницу в цифрах и понять, какие рекламные кампании приводят к продажам.
+Я **Ашраф**, разработчик из Ташкента. Пишу на Python и TypeScript. Мои основные направления — веб-приложения, ИИ-агенты, интеграции и аналитика.
 
-[**Портфолио**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md) · [LinkedIn](https://www.linkedin.com/in/ashraf-mukhtorjonov-01853632b) · [Telegram](https://t.me/Ashraf_571) · [Instagram](https://www.instagram.com/ashik_pm04/) · [English](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/README.md)
+## Проекты
 
-### Избранные проекты
+<p align="center">
+<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="32%" alt="Echelon"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
+<a href="https://belf.uz/ru/"><img src="BELF.svg" width="32%" alt="BELF"></a><br>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#agentlik"><img src="Agentlik.svg" width="32%" alt="Agentlik"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#steak-house"><img src="SteakHouse.svg" width="32%" alt="Steak House"></a>
+</p>
 
-| Проект | Мой вклад |
-| :--- | :--- |
-| [**Echelon**](https://echelon-ai.space/) | Full-stack разработчик. Работаю над ИИ-агентами, интеграциями и сайтом продукта. |
-| [**NUMA**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa) | Отчёты по рекламе, заявкам и доставкам для [Nutrition](https://numa.uz/ru) и [Kids](https://kids.numa.uz/). |
-| [**BELF**](https://belf.uz/ru/) | Участвую в разработке приложения для учёта рабочего времени. |
-| [**ITXABAR**](https://itxabar.uz/) | Автоматизирую работу редакции издания о технологиях в Узбекистане. |
-| [**Agentlik**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#agentlik) | Разрабатываю инструменты для планирования и публикации контента в соцсетях. |
+### [Echelon](https://echelon-ai.space/) · Full-stack разработка
 
-### Опыт и образование
+Работаю над платформой ИИ-агентов. На публичном сайте участвовал в создании интерактивных демо, локализации страниц и оптимизации 3D-модели для мобильных устройств.
 
-Изучаю **Software Engineering** в [IT Park University](https://itpu.uz/) с 2024 года. В командном проекте Steak House был заместителем руководителя JavaScript-команды. В университете также координировал мероприятия, включая хакатон PAYNET × ITPU.
+### NUMA · [Nutrition](https://numa.uz/ru) и [Kids](https://kids.numa.uz/)
 
-[Проекты, стажировка и карьерный путь →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#career)
+Разрабатываю инструменты маркетинговой аналитики и интерфейсы отчётов для двух направлений NUMA.
 
-**Рабочий стек** · Python, Node.js, TypeScript, React, Next.js, PostgreSQL  
+### [BELF](https://belf.uz/ru/) · Учёт рабочего времени
+
+В команде разработчиков BELF работаю над приложением для учёта рабочего времени и посещаемости.
+
+### [ITXABAR](https://itxabar.uz/) · Медиа
+
+Разрабатываю инструменты для редакции издания о стартапах и технологиях Узбекистана.
+
+### Agentlik · Веб-приложение
+
+Работаю над продуктом для малого бизнеса в сфере социальных сетей.
+
+### Другие разработки
+
+В **Weather Dashboard** я использовал TypeScript и браузерные API без UI-фреймворка. В **Brick Breaker** на Python работал над движением мяча и обработкой столкновений.
+
+[Steak House, Digital Cinema и другие проекты →](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
+
+## Технологии
+
+| Область | Инструменты |
+| --- | --- |
+| Программирование и запросы | Python, TypeScript, JavaScript, SQL, Java |
+| Серверная разработка | Django, Node.js, Express, REST API, вебхуки |
+| Интерфейсы | React, Next.js, HTML, CSS |
+| Данные и аналитика | PostgreSQL, MySQL, Excel, Meta Marketing API |
+| ИИ и коммуникации | OpenAI API, Telegram Bot API, Instagram Messaging |
+| Развёртывание | Linux, Nginx, Bash, Git |
+
 **Языки общения** · Русский и английский
