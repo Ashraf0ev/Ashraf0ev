@@ -51,19 +51,26 @@
 
 ## Технологии и практика
 
-| Направление | Инструменты | Как применяю |
-| :--- | :--- | :--- |
-| Веб и мобильные интерфейсы | TypeScript, React, Zustand, Capacitor | Синхронизирую выбор мест с корзиной в [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#digital-cinema). |
-| 3D и производительность | Astro, Three.js, WebGL | Адаптирую разрешение и останавливаю отрисовку вне экрана в [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#echelon). |
-| Серверная разработка | Python, Node.js, REST API | Связываю внешние сервисы и обрабатываю повторные запросы. |
-| Аналитика | SQL, PostgreSQL, Recharts | Разделяю текущие показатели и исторические срезы в [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa). |
-| Автоматизация | JavaScript, Sanity, GitHub Actions | Запускаю импорт по расписанию и отсеиваю дубликаты в [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#itxabar). |
-| Тестирование | Vitest, JUnit 5 | Проверяю пороги уведомлений, фильтры и повторные запуски импорта. |
+**Веб и мобильные приложения** · В [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#digital-cinema) схема зала и корзина используют один список выбранных мест.
+
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/capacitor.svg" height="28" alt="Capacitor">
+
+**Серверная разработка и данные** · В [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa) обновляю текущие показатели, сохраняя предыдущие срезы отчётов.
+
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/restapi.svg" height="28" alt="REST API"> <img src="stack/sql.svg" height="28" alt="SQL"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL">
+
+**3D и визуализация данных** · В [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#echelon) останавливаю отрисовку 3D-модели, когда она уходит за пределы экрана.
+
+<img src="stack/astro.svg" height="28" alt="Astro"> <img src="stack/threedotjs.svg" height="28" alt="Three.js"> <img src="stack/webgl.svg" height="28" alt="WebGL"> <img src="stack/recharts.svg" height="28" alt="Recharts">
+
+**Автоматизация и тестирование** · В [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#itxabar) запускаю импорт по расписанию и проверяю, что повторный запуск не создаёт дубликаты.
+
+<img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
 
 <details>
 <summary>Другие технологии и инструменты</summary>
 
-- **ИИ и интеграции** · OpenAI API, Telegram Bot API, Meta Marketing API, вебхуки
+- **ИИ и интеграции** · OpenAI API, Telegram Bot API, Meta Marketing API, вебхуки и повторные запросы
 - **Приложения** · Java, Django, Express, Next.js, HTML, CSS
 - **Данные** · MySQL, SQLite, CSV, Excel
 - **Сборка и окружение** · Vite, Maven, Git, Linux, Bash, Nginx

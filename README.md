@@ -51,19 +51,26 @@ I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it wit
 
 ## Tools I use
 
-| Area | Tools | How I use them |
-| :--- | :--- | :--- |
-| Web and mobile | TypeScript, React, Zustand, Capacitor | Keep seat selection and cart state in sync in [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#digital-cinema). |
-| 3D performance | Astro, Three.js, WebGL | Adapt resolution and pause offscreen rendering in [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#echelon). |
-| Backend | Python, Node.js, REST APIs | Connect external services and handle retries. |
-| Analytics | SQL, PostgreSQL, Recharts | Keep live totals separate from historical snapshots in [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa). |
-| Automation | JavaScript, Sanity, GitHub Actions | Schedule imports and filter duplicates in [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#itxabar). |
-| Testing | Vitest, JUnit 5 | Test alert thresholds, search filters and repeat imports. |
+**Web and mobile** · In [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#digital-cinema), the seat map and cart share one selection state.
+
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/capacitor.svg" height="28" alt="Capacitor">
+
+**Backend and data** · In [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa), I refresh live totals while preserving earlier report snapshots.
+
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/restapi.svg" height="28" alt="REST API"> <img src="stack/sql.svg" height="28" alt="SQL"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL">
+
+**3D and data visualization** · In [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#echelon), I pause 3D rendering when the model moves offscreen.
+
+<img src="stack/astro.svg" height="28" alt="Astro"> <img src="stack/threedotjs.svg" height="28" alt="Three.js"> <img src="stack/webgl.svg" height="28" alt="WebGL"> <img src="stack/recharts.svg" height="28" alt="Recharts">
+
+**Automation and testing** · In [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#itxabar), I schedule imports and test that retries don’t duplicate stories.
+
+<img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
 
 <details>
 <summary>More tools and integrations</summary>
 
-- **AI and integrations** · OpenAI API, Telegram Bot API, Meta Marketing API, webhooks
+- **AI and integrations** · OpenAI API, Telegram Bot API, Meta Marketing API, webhooks and retries
 - **Applications** · Java, Django, Express, Next.js, HTML, CSS
 - **Data** · MySQL, SQLite, CSV, Excel
 - **Build and environment** · Vite, Maven, Git, Linux, Bash, Nginx
