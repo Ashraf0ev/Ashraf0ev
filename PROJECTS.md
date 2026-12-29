@@ -1,20 +1,27 @@
 [← Profile](https://github.com/Ashraf0ev) · [Русский](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
 
-# Development notes · Ashraf Muxtorjonov
+# Projects and stack
 
-[Echelon](#echelon) · [NUMA](#numa) · [BELF Proctor](#belf-proctor) · [ITXABAR](#itxabar) · [Agentlik](#agentlik) · [Steak House](#steak-house) · [Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker)
+[Echelon](#echelon) · [NUMA](#numa) · [BELF Proctor](#belf-proctor) · [ITXABAR](#itxabar)  
+[Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker)
 
-## Echelon
+<a name="echelon"></a>
 
-`TypeScript` `Astro` `Three.js` `React` `Capacitor`
+<a href="https://echelon-ai.space/"><img src="cards/echelon.svg" width="100%" alt="Echelon"></a>
+
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/astro.svg" height="28" alt="Astro"> <img src="stack/threedotjs.svg" height="28" alt="Three.js"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/capacitor.svg" height="28" alt="Capacitor">
 
 I optimized the interactive 3D server rack for phones and updated the mobile app’s navigation and collapsible chat history.
 
 I combined parts of the 3D model, added adaptive resolution on phones and suspended rendering when the viewer moved offscreen. Users can still take the rack apart and remove drives.
 
-## NUMA
+---
 
-`Python` `React` `TypeScript` `Vite` `Recharts`
+<a name="numa"></a>
+
+<img src="cards/numa.svg" width="100%" alt="NUMA">
+
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/recharts.svg" height="28" alt="Recharts">
 
 I built daily reporting views for Nutrition and Kids, added department breakdowns and adapted wide tables for smaller screens.
 
@@ -22,58 +29,68 @@ I separated live totals from saved snapshots. Evening updates appear in the clos
 
 [NUMA Nutrition](https://numa.uz/ru) · [NUMA Kids](https://kids.numa.uz/)
 
-## BELF Proctor
+---
 
-**Product stack** · `C#` `.NET` `Node.js` `Express` `Prisma` `PostgreSQL` `React`
+<a name="belf-proctor"></a>
+
+<a href="https://belf.uz/ru/"><img src="cards/belf-proctor.svg" width="100%" alt="BELF Proctor"></a>
+
+**Product stack** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
 I contribute to BELF’s online exam proctoring system, focusing on integrations and exam session analytics.
 
 The product combines a desktop client, a server API and an admin dashboard. The analytics work connects events from an exam session to the report that an exam organizer reviews.
 
-## ITXABAR
+---
 
-`JavaScript` `Node.js` `Sanity` `GitHub Actions` `Vitest`
+<a name="itxabar"></a>
+
+<a href="https://itxabar.uz/"><img src="cards/itxabar.svg" width="100%" alt="ITXABAR"></a>
+
+<img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
 I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it with GitHub Actions.
 
 The same article can appear in multiple channels. I added duplicate checks and tests for repeated imports so previously processed stories stay out of the queue and editorial changes survive.
 
-## Agentlik
+---
 
-`TypeScript` `Next.js` `React` `Ollama` `Telegram Bot API`
+<a name="digital-cinema"></a>
 
-I integrated a local model through Ollama for content planning and added duplicate posting protection to the Telegram bot.
+<img src="cards/digital-cinema.svg" width="100%" alt="Digital Cinema">
 
-I handled repeated clicks and app restarts, both of which could cause a post to go live twice. I also added alerts for failed posts.
+<img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/vite.svg" height="28" alt="Vite">
 
-## Steak House
+**IT Park University** · I built the seat picker, cart and ticket pricing. I put booking state in Zustand so the seating chart and cart share one list of selected seats. Switching screenings clears the previous selection.
 
-**Product stack** · `React` `JavaScript` `Vite` `ASP.NET Core` `EF Core` `SQLite`
+---
 
-I connected the storefront to the team’s API and added lazy loading for customer accounts, the admin panel and fulfillment options.
+<a name="furniture-warehouse"></a>
 
-I used `React.lazy` and `Suspense` so opening the menu doesn’t download every screen. Each deferred section has a loading state. The app runs locally.
+<img src="cards/furniture-warehouse.svg" width="100%" alt="Furniture Warehouse">
 
-## Digital Cinema
+<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/apachemaven.svg" height="28" alt="Maven"> <img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
 
-`React` `TypeScript` `Zustand` `Vite`
+**IT Park University** · I separated CSV storage from inventory search. Each filter represents a single criterion, such as a price range or a minimum seat count. I wrote JUnit tests for price, material, weight and seating capacity.
 
-I built the seat picker, cart and ticket pricing. I put booking state in Zustand so the seating chart and cart share one list of selected seats. Switching screenings clears the previous selection.
+---
 
-## Furniture Warehouse
+<a name="weather-dashboard"></a>
 
-`Java` `Maven` `CSV` `JUnit 5`
+<img src="cards/weather-dashboard.svg" width="100%" alt="Weather Dashboard">
 
-I separated CSV storage from inventory search. Each filter represents a single criterion, such as a price range or a minimum seat count. I wrote JUnit tests for price, material, weight and seating capacity.
-
-## Weather Dashboard
-
-`TypeScript` `DOM` `Open-Meteo` `Vitest`
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/dom.svg" height="28" alt="DOM"> <img src="stack/openmeteo.svg" height="28" alt="Open-Meteo"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
 I built the UI with native browser APIs. City search resolves a name to coordinates before fetching the forecast. Favorites and alert rules persist in `localStorage`. I used Vitest to check which temperature thresholds and weather conditions trigger a match.
 
-## Brick Breaker
+---
 
-`Python` `Pygame`
+<a name="brick-breaker"></a>
 
-I separated the game loop from the behavior of the ball, paddle and bricks. A paddle collision reverses the ball only when it’s moving downward. That prevents a second bounce while the two objects still overlap.
+<img src="cards/brick-breaker.svg" width="100%" alt="Brick Breaker">
+
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/pygame.svg" height="28" alt="Pygame">
+
+**EPAM internship** · I separated the game loop from the behavior of the ball, paddle and bricks. A paddle collision reverses the ball only when it’s moving downward. That prevents a second bounce while the two objects still overlap.
+
+[↑ Back to top](#projects-and-stack)

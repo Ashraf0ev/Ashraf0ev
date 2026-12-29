@@ -12,54 +12,42 @@ I’m especially interested in the software around a language model. Which tools
 
 I also work on **marketing analytics and business automation**, combining data processing, web development and dashboard design.
 
+I study **Software Engineering** at [IT Park University](https://itpu.uz/). During my EPAM internship, I built [Brick Breaker](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#brick-breaker) with Python and Pygame.
+
 ## Selected projects
 
 <p align="center">
-<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="32%" alt="Echelon"></a>
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
-<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="32%" alt="BELF"></a><br>
-<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
-<img src="Agentlik.svg?v=3" width="32%" alt="Agentlik">
-<img src="SteakHouse.svg?v=3" width="32%" alt="Steak House">
+<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="48%" alt="Echelon"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="48%" alt="NUMA"></a><br>
+<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="48%" alt="BELF"></a>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="48%" alt="ITXABAR"></a>
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack development
 
 I optimized the interactive 3D server rack for phones and updated the mobile app’s navigation and collapsible chat history.
 
-`TypeScript` `Astro` `Three.js` `React` `Capacitor`
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/astro.svg" height="28" alt="Astro"> <img src="stack/threedotjs.svg" height="28" alt="Three.js"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/capacitor.svg" height="28" alt="Capacitor">
 
 ### NUMA · [Nutrition](https://numa.uz/ru) and [Kids](https://kids.numa.uz/)
 
 I built daily reporting views for Nutrition and Kids, added department breakdowns and adapted wide tables for smaller screens.
 
-`Python` `React` `TypeScript` `Vite` `Recharts`
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/recharts.svg" height="28" alt="Recharts">
 
 ### [BELF](https://belf.uz/ru/) · Exam proctoring
 
 I contribute to BELF’s online exam proctoring system, focusing on integrations and exam session analytics.
 
-**Product stack** · `C#` `.NET` `Node.js` `Express` `Prisma` `PostgreSQL` `React`
+**Product stack** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
 ### [ITXABAR](https://itxabar.uz/) · Editorial automation
 
 I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it with GitHub Actions.
 
-`JavaScript` `Node.js` `Sanity` `GitHub Actions` `Vitest`
+<img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
-### Agentlik · AI content planning
-
-I integrated a local model through Ollama for content planning and added duplicate posting protection to the Telegram bot.
-
-`TypeScript` `Next.js` `React` `Ollama` `Telegram Bot API`
-
-### Steak House · Local project
-
-I connected the storefront to the team’s API and added lazy loading for customer accounts, the admin panel and fulfillment options.
-
-**Product stack** · `React` `JavaScript` `Vite` `ASP.NET Core` `EF Core` `SQLite`
-
-[**Engineering notes on 10 projects →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
+[**Engineering notes on 8 projects →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
 
 ## Tools I use
 

@@ -12,54 +12,42 @@
 
 Ещё одно направление моей работы — **маркетинговая аналитика и автоматизация**. Здесь я соединяю работу с данными, разработку веб-приложений и дизайн отчётов.
 
+Изучаю **Software Engineering** в [IT Park University](https://itpu.uz/). На стажировке в EPAM разработал [Brick Breaker](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#brick-breaker) на Python и Pygame.
+
 ## Проекты
 
 <p align="center">
-<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="32%" alt="Echelon"></a>
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa"><img src="NUMA.svg" width="32%" alt="NUMA"></a>
-<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="32%" alt="BELF"></a><br>
-<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="32%" alt="ITXABAR"></a>
-<img src="Agentlik.svg?v=3" width="32%" alt="Agentlik">
-<img src="SteakHouse.svg?v=3" width="32%" alt="Steak House">
+<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="48%" alt="Echelon"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa"><img src="NUMA.svg" width="48%" alt="NUMA"></a><br>
+<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="48%" alt="BELF"></a>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="48%" alt="ITXABAR"></a>
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack разработка
 
 Оптимизировал интерактивную 3D-модель серверной стойки для телефонов. В мобильном приложении доработал меню и сворачиваемую историю чатов.
 
-`TypeScript` `Astro` `Three.js` `React` `Capacitor`
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/astro.svg" height="28" alt="Astro"> <img src="stack/threedotjs.svg" height="28" alt="Three.js"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/capacitor.svg" height="28" alt="Capacitor">
 
 ### NUMA · [Nutrition](https://numa.uz/ru) и [Kids](https://kids.numa.uz/)
 
 Разработал интерфейс ежедневных отчётов для Nutrition и Kids. Добавил разбивку показателей по отделам и адаптировал таблицы для узких экранов.
 
-`Python` `React` `TypeScript` `Vite` `Recharts`
+<img src="stack/python.svg" height="28" alt="Python"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/recharts.svg" height="28" alt="Recharts">
 
 ### [BELF](https://belf.uz/ru/) · Прокторинг
 
 Участвую в разработке системы прокторинга для онлайн-экзаменов. Моя часть работы — интеграции и аналитика экзаменационных сессий.
 
-**Стек продукта** · `C#` `.NET` `Node.js` `Express` `Prisma` `PostgreSQL` `React`
+**Стек продукта** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
 ### [ITXABAR](https://itxabar.uz/) · Автоматизация редакции
 
 Написал импорт публикаций из Telegram в редакционную очередь Sanity. Настроил запуск по расписанию через GitHub Actions.
 
-`JavaScript` `Node.js` `Sanity` `GitHub Actions` `Vitest`
+<img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
-### Agentlik · ИИ для планирования контента
-
-Подключил локальную модель через Ollama для создания контент-плана. В Telegram-боте добавил защиту от повторной отправки постов.
-
-`TypeScript` `Next.js` `React` `Ollama` `Telegram Bot API`
-
-### Steak House · Локальный проект
-
-Подключил интерфейс ресторана к API команды. Вынес личный кабинет, панель администратора и выбор способа получения заказа из начальной загрузки.
-
-**Стек продукта** · `React` `JavaScript` `Vite` `ASP.NET Core` `EF Core` `SQLite`
-
-[**Технические заметки по 10 проектам →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
+[**Технические заметки по 8 проектам →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
 
 ## Технологии
 
