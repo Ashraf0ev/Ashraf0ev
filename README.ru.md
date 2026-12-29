@@ -37,9 +37,9 @@
 
 ### [BELF](https://belf.uz/ru/) · Прокторинг
 
-Участвую в разработке системы прокторинга для онлайн-экзаменов. Моя часть работы — интеграции и аналитика экзаменационных сессий.
+В BELF я работаю над интеграциями и аналитикой экзаменационных сессий. Команда разрабатывает клиент на C#, API на Node.js и панель администратора на React.
 
-**Стек продукта** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
 ### [ITXABAR](https://itxabar.uz/) · Автоматизация редакции
 
@@ -47,17 +47,27 @@
 
 <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
-[**Технические заметки по 8 проектам →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
+[**Технические заметки по 9 проектам →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md)
 
-## Технологии
+## Технологии и практика
 
-| Область | Инструменты |
-| --- | --- |
-| Программирование и запросы | Python, TypeScript, JavaScript, SQL, Java |
-| Серверная разработка | Django, Node.js, Express, REST API, вебхуки |
-| Интерфейсы | React, Next.js, HTML, CSS |
-| Данные и аналитика | PostgreSQL, MySQL, Excel, Meta Marketing API |
-| ИИ и коммуникации | OpenAI API, Telegram Bot API, Instagram Messaging |
-| Развёртывание | Linux, Nginx, Bash, Git |
+| Направление | Инструменты | Как применяю |
+| :--- | :--- | :--- |
+| Веб и мобильные интерфейсы | TypeScript, React, Zustand, Capacitor | Синхронизирую выбор мест с корзиной в [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#digital-cinema). |
+| 3D и производительность | Astro, Three.js, WebGL | Адаптирую разрешение и останавливаю отрисовку вне экрана в [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#echelon). |
+| Серверная разработка | Python, Node.js, REST API | Связываю внешние сервисы и обрабатываю повторные запросы. |
+| Аналитика | SQL, PostgreSQL, Recharts | Разделяю текущие показатели и исторические срезы в [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa). |
+| Автоматизация | JavaScript, Sanity, GitHub Actions | Запускаю импорт по расписанию и отсеиваю дубликаты в [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#itxabar). |
+| Тестирование | Vitest, JUnit 5 | Проверяю пороги уведомлений, фильтры и повторные запуски импорта. |
+
+<details>
+<summary>Другие технологии и инструменты</summary>
+
+- **ИИ и интеграции** · OpenAI API, Telegram Bot API, Meta Marketing API, вебхуки
+- **Приложения** · Java, Django, Express, Next.js, HTML, CSS
+- **Данные** · MySQL, SQLite, CSV, Excel
+- **Сборка и окружение** · Vite, Maven, Git, Linux, Bash, Nginx
+
+</details>
 
 **Языки общения** · Русский и английский

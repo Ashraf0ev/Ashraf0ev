@@ -37,9 +37,9 @@ I built daily reporting views for Nutrition and Kids, added department breakdown
 
 ### [BELF](https://belf.uz/ru/) · Exam proctoring
 
-I contribute to BELF’s online exam proctoring system, focusing on integrations and exam session analytics.
+I work on integrations and session analytics for BELF’s online exam platform. The team builds the client in C#, the API in Node.js and the dashboard in React.
 
-**Product stack** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
 ### [ITXABAR](https://itxabar.uz/) · Editorial automation
 
@@ -47,17 +47,27 @@ I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it wit
 
 <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/sanity.svg" height="28" alt="Sanity"> <img src="stack/githubactions.svg" height="28" alt="GitHub Actions"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
-[**Engineering notes on 8 projects →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
+[**Engineering notes on 9 projects →**](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md)
 
 ## Tools I use
 
-| Area | Languages and tools |
-| --- | --- |
-| Programming and queries | Python, TypeScript, JavaScript, SQL, Java |
-| Backend | Django, Node.js, Express, REST APIs, webhooks |
-| Frontend | React, Next.js, HTML, CSS |
-| Data and analytics | PostgreSQL, MySQL, Excel, Meta Marketing API |
-| AI and messaging | OpenAI API, Telegram Bot API, Instagram Messaging |
-| Deployment | Linux, Nginx, Bash, Git |
+| Area | Tools | How I use them |
+| :--- | :--- | :--- |
+| Web and mobile | TypeScript, React, Zustand, Capacitor | Keep seat selection and cart state in sync in [Digital Cinema](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#digital-cinema). |
+| 3D performance | Astro, Three.js, WebGL | Adapt resolution and pause offscreen rendering in [Echelon](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#echelon). |
+| Backend | Python, Node.js, REST APIs | Connect external services and handle retries. |
+| Analytics | SQL, PostgreSQL, Recharts | Keep live totals separate from historical snapshots in [NUMA](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa). |
+| Automation | JavaScript, Sanity, GitHub Actions | Schedule imports and filter duplicates in [ITXABAR](https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#itxabar). |
+| Testing | Vitest, JUnit 5 | Test alert thresholds, search filters and repeat imports. |
+
+<details>
+<summary>More tools and integrations</summary>
+
+- **AI and integrations** · OpenAI API, Telegram Bot API, Meta Marketing API, webhooks
+- **Applications** · Java, Django, Express, Next.js, HTML, CSS
+- **Data** · MySQL, SQLite, CSV, Excel
+- **Build and environment** · Vite, Maven, Git, Linux, Bash, Nginx
+
+</details>
 
 **Spoken languages** · Russian and English

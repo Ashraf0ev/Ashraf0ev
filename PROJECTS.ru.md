@@ -3,7 +3,7 @@
 # Проекты и стек
 
 [Echelon](#echelon) · [NUMA](#numa) · [BELF Proctor](#belf-proctor) · [ITXABAR](#itxabar)  
-[Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker)
+[Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker) · [Steak House](#steak-house)
 
 <a name="echelon"></a>
 
@@ -35,9 +35,9 @@
 
 <a href="https://belf.uz/ru/"><img src="cards/belf-proctor.svg" width="100%" alt="BELF Proctor"></a>
 
-**Стек продукта** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
-Участвую в разработке системы прокторинга для онлайн-экзаменов. Моя часть работы — интеграции и аналитика экзаменационных сессий.
+В BELF я работаю над интеграциями и аналитикой экзаменационных сессий. Команда разрабатывает клиент на C#, API на Node.js и панель администратора на React.
 
 В системе есть клиентское приложение, серверный API и панель администратора. Для аналитики важна связь между событиями одной сессии и итоговым отчётом, который просматривает организатор экзамена.
 
@@ -92,5 +92,17 @@
 <img src="stack/python.svg" height="28" alt="Python"> <img src="stack/pygame.svg" height="28" alt="Pygame">
 
 **Стажировка в EPAM** · Разделил игровой цикл и поведение мяча, платформы и блоков. При столкновении с платформой меняю направление мяча, только если он движется вниз. Это исключает повторный отскок, пока объекты ещё пересекаются.
+
+---
+
+<a name="steak-house"></a>
+
+<img src="cards/steak-house.svg" width="100%" alt="Steak House">
+
+<img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite">
+
+**Локальный проект** · Подключил интерфейс ресторана на React к API команды на ASP.NET Core. Вынес личный кабинет, панель администратора и выбор способа получения заказа в отдельные модули.
+
+Использовал `React.lazy` и `Suspense`, чтобы при открытии меню браузер загружал только нужные компоненты. Остальные экраны загружаются при переходе к ним.
 
 [↑ К началу](#проекты-и-стек)

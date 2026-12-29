@@ -3,7 +3,7 @@
 # Projects and stack
 
 [Echelon](#echelon) · [NUMA](#numa) · [BELF Proctor](#belf-proctor) · [ITXABAR](#itxabar)  
-[Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker)
+[Digital Cinema](#digital-cinema) · [Furniture Warehouse](#furniture-warehouse) · [Weather Dashboard](#weather-dashboard) · [Brick Breaker](#brick-breaker) · [Steak House](#steak-house)
 
 <a name="echelon"></a>
 
@@ -35,9 +35,9 @@ I separated live totals from saved snapshots. Evening updates appear in the clos
 
 <a href="https://belf.uz/ru/"><img src="cards/belf-proctor.svg" width="100%" alt="BELF Proctor"></a>
 
-**Product stack** · <img src="stack/csharp.svg" height="28" alt="C#"> <img src="stack/dotnet.svg" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
 
-I contribute to BELF’s online exam proctoring system, focusing on integrations and exam session analytics.
+I work on integrations and session analytics for BELF’s online exam platform. The team builds the client in C#, the API in Node.js and the dashboard in React.
 
 The product combines a desktop client, a server API and an admin dashboard. The analytics work connects events from an exam session to the report that an exam organizer reviews.
 
@@ -92,5 +92,17 @@ I built the UI with native browser APIs. City search resolves a name to coordina
 <img src="stack/python.svg" height="28" alt="Python"> <img src="stack/pygame.svg" height="28" alt="Pygame">
 
 **EPAM internship** · I separated the game loop from the behavior of the ball, paddle and bricks. A paddle collision reverses the ball only when it’s moving downward. That prevents a second bounce while the two objects still overlap.
+
+---
+
+<a name="steak-house"></a>
+
+<img src="cards/steak-house.svg" width="100%" alt="Steak House">
+
+<img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite">
+
+**Local project** · I connected the restaurant’s React storefront to the team’s ASP.NET Core API. I split the customer account, admin panel and fulfillment options into separate modules.
+
+I used `React.lazy` and `Suspense` to keep those screens out of the initial menu bundle. The browser loads each one when the user opens it.
 
 [↑ Back to top](#projects-and-stack)
