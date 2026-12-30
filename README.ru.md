@@ -17,10 +17,10 @@
 ## Проекты
 
 <p align="center">
-<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="48%" alt="Echelon"></a>
+<a href="https://echelon-ai.space/"><img src="Echelon.svg?v=5" width="48%" alt="Echelon"></a>
 <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.ru.md#numa"><img src="NUMA.svg" width="48%" alt="NUMA"></a><br>
-<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="48%" alt="BELF"></a>
-<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="48%" alt="ITXABAR"></a>
+<a href="https://belf.uz/ru/"><img src="BELF.svg?v=5" width="48%" alt="BELF"></a>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg?v=5" width="48%" alt="ITXABAR"></a>
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack разработка
@@ -70,10 +70,14 @@
 <details>
 <summary>Другие технологии и инструменты</summary>
 
-- **ИИ и интеграции** · OpenAI API, Telegram Bot API, Meta Marketing API, вебхуки и повторные запросы
-- **Приложения** · Java, Django, Express, Next.js, HTML, CSS
-- **Данные** · MySQL, SQLite, CSV, Excel
-- **Сборка и окружение** · Vite, Maven, Git, Linux, Bash, Nginx
+**ИИ и интеграции**  
+<img src="stack/openai.svg" height="28" alt="OpenAI API"> <img src="stack/telegram.svg" height="28" alt="Telegram Bot API"> <img src="stack/meta.svg" height="28" alt="Meta Marketing API"> <img src="stack/webhook.svg" height="28" alt="Webhooks">
+**Приложения**  
+<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/django.svg" height="28" alt="Django"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/nextdotjs.svg" height="28" alt="Next.js"> <img src="stack/html5.svg" height="28" alt="HTML"> <img src="stack/css3.svg" height="28" alt="CSS">
+**Данные**  
+<img src="stack/mysql.svg" height="28" alt="MySQL"> <img src="stack/sqlite.svg" height="28" alt="SQLite"> <img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/excel.svg" height="28" alt="Excel">
+**Сборка и окружение**  
+<img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/apachemaven.svg" height="28" alt="Maven"> <img src="stack/git.svg" height="28" alt="Git"> <img src="stack/linux.svg" height="28" alt="Linux"> <img src="stack/gnubash.svg" height="28" alt="Bash"> <img src="stack/nginx.svg" height="28" alt="Nginx">
 
 </details>
 

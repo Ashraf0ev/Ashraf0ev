@@ -17,10 +17,10 @@ I study **Software Engineering** at [IT Park University](https://itpu.uz/). Duri
 ## Selected projects
 
 <p align="center">
-<a href="https://echelon-ai.space/"><img src="Echelon.svg" width="48%" alt="Echelon"></a>
+<a href="https://echelon-ai.space/"><img src="Echelon.svg?v=5" width="48%" alt="Echelon"></a>
 <a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="48%" alt="NUMA"></a><br>
-<a href="https://belf.uz/ru/"><img src="BELF.svg?v=4" width="48%" alt="BELF"></a>
-<a href="https://itxabar.uz/"><img src="ITXABAR.svg" width="48%" alt="ITXABAR"></a>
+<a href="https://belf.uz/ru/"><img src="BELF.svg?v=5" width="48%" alt="BELF"></a>
+<a href="https://itxabar.uz/"><img src="ITXABAR.svg?v=5" width="48%" alt="ITXABAR"></a>
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack development
@@ -70,10 +70,14 @@ I wrote a Telegram importer for the newsroom’s Sanity CMS and scheduled it wit
 <details>
 <summary>More tools and integrations</summary>
 
-- **AI and integrations** · OpenAI API, Telegram Bot API, Meta Marketing API, webhooks and retries
-- **Applications** · Java, Django, Express, Next.js, HTML, CSS
-- **Data** · MySQL, SQLite, CSV, Excel
-- **Build and environment** · Vite, Maven, Git, Linux, Bash, Nginx
+**AI and integrations**  
+<img src="stack/openai.svg" height="28" alt="OpenAI API"> <img src="stack/telegram.svg" height="28" alt="Telegram Bot API"> <img src="stack/meta.svg" height="28" alt="Meta Marketing API"> <img src="stack/webhook.svg" height="28" alt="Webhooks">
+**Applications**  
+<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/django.svg" height="28" alt="Django"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/nextdotjs.svg" height="28" alt="Next.js"> <img src="stack/html5.svg" height="28" alt="HTML"> <img src="stack/css3.svg" height="28" alt="CSS">
+**Data**  
+<img src="stack/mysql.svg" height="28" alt="MySQL"> <img src="stack/sqlite.svg" height="28" alt="SQLite"> <img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/excel.svg" height="28" alt="Excel">
+**Build and environment**  
+<img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/apachemaven.svg" height="28" alt="Maven"> <img src="stack/git.svg" height="28" alt="Git"> <img src="stack/linux.svg" height="28" alt="Linux"> <img src="stack/gnubash.svg" height="28" alt="Bash"> <img src="stack/nginx.svg" height="28" alt="Nginx">
 
 </details>
 
