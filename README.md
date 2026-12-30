@@ -17,10 +17,10 @@ I study **Software Engineering** at [IT Park University](https://itpu.uz/). Duri
 ## Selected projects
 
 <p align="center">
-<a href="https://echelon-ai.space/"><img src="cards/echelon-brand.svg" width="48%" alt="Echelon"></a>
-<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="NUMA.svg" width="48%" alt="NUMA"></a><br>
-<a href="https://belf.uz/ru/"><img src="cards/belf-brand.svg" width="48%" alt="BELF"></a>
-<a href="https://itxabar.uz/"><img src="cards/itxabar-brand.svg" width="48%" alt="ITXABAR"></a>
+<a href="https://echelon-ai.space/"><img src="cards/echelon-tile.svg" width="48%" alt="Echelon"></a>
+<a href="https://github.com/Ashraf0ev/Ashraf0ev/blob/main/PROJECTS.md#numa"><img src="cards/numa-tile.svg" width="48%" alt="NUMA"></a><br>
+<a href="https://belf.uz/ru/"><img src="cards/belf-tile.svg" width="48%" alt="BELF"></a>
+<a href="https://itxabar.uz/"><img src="cards/itxabar-tile.svg" width="48%" alt="ITXABAR"></a>
 </p>
 
 ### [Echelon](https://echelon-ai.space/) · Full-stack development
