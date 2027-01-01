@@ -35,7 +35,7 @@ I separated live totals from saved snapshots. Evening updates appear in the clos
 
 <a href="https://belf.uz/ru/"><img src="cards/belf-proctor.svg?v=6" width="100%" alt="BELF Proctor"></a>
 
-<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL">
 
 I work on integrations and session analytics for BELF’s online exam platform. The team builds the client in C#, the API in Node.js and the dashboard in React.
 
@@ -59,7 +59,8 @@ The same article can appear in multiple channels. I added duplicate checks and t
 
 <img src="cards/digital-cinema.svg?v=6" width="100%" alt="Digital Cinema">
 
-<img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/vite.svg" height="28" alt="Vite">
+<img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript">  
+<img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/vite.svg" height="28" alt="Vite">
 
 **IT Park University** · I built the seat picker, cart and ticket pricing. I put booking state in Zustand so the seating chart and cart share one list of selected seats. Switching screenings clears the previous selection.
 
@@ -69,7 +70,8 @@ The same article can appear in multiple channels. I added duplicate checks and t
 
 <img src="cards/furniture-warehouse.svg?v=6" width="100%" alt="Furniture Warehouse">
 
-<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/apachemaven.svg" height="28" alt="Maven"> <img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
+<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/apachemaven.svg" height="28" alt="Maven">  
+<img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
 
 **IT Park University** · I separated CSV storage from inventory search. Each filter represents a single criterion, such as a price range or a minimum seat count. I wrote JUnit tests for price, material, weight and seating capacity.
 
@@ -79,7 +81,8 @@ The same article can appear in multiple channels. I added duplicate checks and t
 
 <img src="cards/weather-dashboard.svg?v=6" width="100%" alt="Weather Dashboard">
 
-<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/dom.svg" height="28" alt="DOM"> <img src="stack/openmeteo.svg" height="28" alt="Open-Meteo"> <img src="stack/vitest.svg" height="28" alt="Vitest">
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/dom.svg" height="28" alt="DOM">  
+<img src="stack/openmeteo.svg" height="28" alt="Open-Meteo"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
 I built the UI with native browser APIs. City search resolves a name to coordinates before fetching the forecast. Favorites and alert rules persist in `localStorage`. I used Vitest to check which temperature thresholds and weather conditions trigger a match.
 
@@ -99,7 +102,7 @@ I built the UI with native browser APIs. City search resolves a name to coordina
 
 <img src="cards/steak-house.svg?v=6" width="100%" alt="Steak House">
 
-<img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite">
+<img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/vite.svg" height="28" alt="Vite">
 
 **Local project** · I connected the restaurant’s React storefront to the team’s ASP.NET Core API. I split the customer account, admin panel and fulfillment options into separate modules.
 

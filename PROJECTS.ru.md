@@ -35,7 +35,7 @@
 
 <a href="https://belf.uz/ru/"><img src="cards/belf-proctor.svg?v=6" width="100%" alt="BELF Proctor"></a>
 
-<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL"> <img src="stack/react.svg" height="28" alt="React">
+<img src="stack/csharp.svg?v=2" height="28" alt="C#"> <img src="stack/dotnet.svg?v=2" height="28" alt=".NET"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/prisma.svg" height="28" alt="Prisma"> <img src="stack/nodedotjs.svg" height="28" alt="Node.js"> <img src="stack/express.svg" height="28" alt="Express"> <img src="stack/postgresql.svg" height="28" alt="PostgreSQL">
 
 В BELF я работаю над интеграциями и аналитикой экзаменационных сессий. Команда разрабатывает клиент на C#, API на Node.js и панель администратора на React.
 
@@ -59,7 +59,8 @@
 
 <img src="cards/digital-cinema.svg?v=6" width="100%" alt="Digital Cinema">
 
-<img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/vite.svg" height="28" alt="Vite">
+<img src="stack/react.svg" height="28" alt="React"> <img src="stack/typescript.svg" height="28" alt="TypeScript">  
+<img src="stack/zustand.svg" height="28" alt="Zustand"> <img src="stack/vite.svg" height="28" alt="Vite">
 
 **IT Park University** · Собрал экран выбора мест, корзину и расчёт стоимости билетов. Состояние бронирования вынес в Zustand. Схема зала и корзина используют один список выбранных мест, а при смене сеанса предыдущий выбор сбрасывается.
 
@@ -69,7 +70,8 @@
 
 <img src="cards/furniture-warehouse.svg?v=6" width="100%" alt="Furniture Warehouse">
 
-<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/apachemaven.svg" height="28" alt="Maven"> <img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
+<img src="stack/openjdk.svg" height="28" alt="Java"> <img src="stack/apachemaven.svg" height="28" alt="Maven">  
+<img src="stack/csv.svg" height="28" alt="CSV"> <img src="stack/junit5.svg" height="28" alt="JUnit 5">
 
 **IT Park University** · Отделил чтение CSV от правил поиска мебели. Каждый фильтр задаёт отдельное условие, например диапазон цен или минимальное число мест. В JUnit проверил выборки по цене, материалу, весу и вместимости.
 
@@ -79,7 +81,8 @@
 
 <img src="cards/weather-dashboard.svg?v=6" width="100%" alt="Weather Dashboard">
 
-<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/dom.svg" height="28" alt="DOM"> <img src="stack/openmeteo.svg" height="28" alt="Open-Meteo"> <img src="stack/vitest.svg" height="28" alt="Vitest">
+<img src="stack/typescript.svg" height="28" alt="TypeScript"> <img src="stack/dom.svg" height="28" alt="DOM">  
+<img src="stack/openmeteo.svg" height="28" alt="Open-Meteo"> <img src="stack/vitest.svg" height="28" alt="Vitest">
 
 Написал интерфейс на нативных API браузера. Поиск сначала преобразует название города в координаты, затем запрашивает прогноз. Избранное и правила уведомлений сохраняются в `localStorage`. Для проверки порогов температуры и погодных условий написал тесты на Vitest.
 
@@ -99,7 +102,7 @@
 
 <img src="cards/steak-house.svg?v=6" width="100%" alt="Steak House">
 
-<img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/vite.svg" height="28" alt="Vite"> <img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite">
+<img src="stack/aspnet.svg" height="28" alt="ASP.NET Core"> <img src="stack/sqlite.svg" height="28" alt="SQLite"> <img src="stack/react.svg" height="28" alt="React"> <img src="stack/javascript.svg" height="28" alt="JavaScript"> <img src="stack/efcore.svg" height="28" alt="EF Core"> <img src="stack/vite.svg" height="28" alt="Vite">
 
 **Локальный проект** · Подключил интерфейс ресторана на React к API команды на ASP.NET Core. Вынес личный кабинет, панель администратора и выбор способа получения заказа в отдельные модули.
 
